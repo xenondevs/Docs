@@ -40,7 +40,7 @@ object Blocks {
 ```
 
 1. Nova will load this class during addon initialization, causing your blocks to be registered.
-2. Delegates the drop logic to `#!kotlin TileEntity.getDrops`.
+2. Delegates block and experience drop logic to `#!kotlin TileEntity.getBlockDrops` and `#!kotlin TileEntity.getExp`.
 3. Delegates interactions to `#!kotlin TileEntity.use` and `#!kotlin TileEntity.useItemOn`. This is also required if your tile-entity has a [GUI](../guis/tile-entity-menu.md).
 4. The rate at which `#!kotlin TileEntity.handleTick` function is called. This defaults to `20`, so you wouldn't need to specify it in this case.
 
